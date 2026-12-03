@@ -1,0 +1,14 @@
+interface:
+  display_name: Caribbean AI Alignment
+  short_description: Assess AI projects against local evidence and needs
+  default_prompt: Use $caribbean-ai-alignment to assess this project and identify
+    the evidence gaps.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

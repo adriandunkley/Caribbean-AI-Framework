@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">Caribbean AI Alignment keeps serious concerns ahead of the score</title>
+  <desc id="desc">A scoped AI use and an evidence register feed two reviews. Eight domains produce a score, coverage and missing-evidence bounds. Five critical checks can require a pause regardless of the score. A human records the decision, next test and accountable owner.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#374151"/></marker></defs>
+  <rect width="1200" height="980" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172033">
+    <text x="60" y="63" font-size="34" font-weight="700">Caribbean AI Alignment</text>
+    <text x="60" y="108" font-size="27">Serious concerns take priority over the score.</text>
+    <rect x="200" y="158" width="800" height="126" rx="16" fill="#eff6ff" stroke="#2156a5" stroke-width="2"/>
+    <text x="600" y="202" text-anchor="middle" font-size="28" font-weight="700">Define the use and inspect the evidence</text>
+    <text x="600" y="244" text-anchor="middle" font-size="23">Task · people · place · language · review date</text>
+    <path d="M600 284 V320 H310 V358 M600 320 H890 V358" fill="none" stroke="#374151" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M310 340 V358" fill="none" stroke="#374151" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="60" y="370" width="500" height="218" rx="16" fill="#f5f7fb" stroke="#75839b" stroke-width="2"/>
+    <text x="310" y="416" text-anchor="middle" font-size="29" font-weight="700">Rate eight domains</text>
+    <text x="310" y="460" text-anchor="middle" font-size="23">0–4, with evidence for each rating</text>
+    <text x="310" y="500" text-anchor="middle" font-size="23">Keep unknowns separate.</text>
+    <text x="310" y="548" text-anchor="middle" font-size="23">Report score, coverage and bounds.</text>
+    <rect x="640" y="370" width="500" height="218" rx="16" fill="#fff6e7" stroke="#a15a00" stroke-width="2"/>
+    <text x="890" y="416" text-anchor="middle" font-size="29" font-weight="700">Check serious concerns</text>
+    <text x="890" y="460" text-anchor="middle" font-size="23">Rights · exclusion · sensitive data</text>
+    <text x="890" y="500" text-anchor="middle" font-size="23">Human remedy · cultural permission</text>
+    <text x="890" y="548" text-anchor="middle" font-size="23">An open concern requires review.</text>
+    <path d="M310 588 V630 H890 V588" fill="none" stroke="#374151" stroke-width="3"/>
+    <path d="M600 630 V676" fill="none" stroke="#374151" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="200" y="688" width="800" height="128" rx="16" fill="#172033"/>
+    <text x="600" y="736" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">Put the decision status first</text>
+    <text x="600" y="778" text-anchor="middle" font-size="23" fill="#fff">Critical review → incomplete → gaps → human review</text>
+    <text x="600" y="873" text-anchor="middle" font-size="25">A named person owns the decision and next test.</text>
+    <text x="60" y="935" font-size="19" fill="#526078">Proposed method v0.1. A score does not authorise deployment.</text>
+    <text x="1140" y="935" text-anchor="end" font-size="19" fill="#526078">Adrian Dunkley</text>
+  </g>
+<!-- Edition: Adrian Dunkley; original method diagram by Adrian Dunkley. --></svg>

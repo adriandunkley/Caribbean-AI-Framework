@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-12-03",
+  "purpose": "Verify that the canonical skill, platform packages and preserved papers retain their specified release bytes.",
+  "preserved_files": [
+    {
+      "path": "skills/caribbean-ai-alignment/SKILL.md",
+      "sha256": "6a7d52c0816d0efc89631af2a25b4293f05fd4e676b3945481a7d54c349e9f91"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/references/sources.bib",
+      "sha256": "256a70878c888c8becde841d0c6e07c8b3308ec2a1f5faecf144dabb2ca52fc6"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/references/sources.md",
+      "sha256": "ca98c1e9433222d49152fd2b78bf305088acbdcae9529acd0b57aac05579d144"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/references/claim-evidence.csv",
+      "sha256": "1c0b4f89a26f557ac3a4bee102566866001e3cbb3eddf35ad7ef0fa46da5dec9"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/references/methodology.md",
+      "sha256": "e10487a7dd7cc996895d4b46508469ea99deecdc1a1e4d51133c105200373c7f"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/references/context-checklist.md",
+      "sha256": "29ffde599977c97be725e0a667cca9663797bfb74867704ad76b0ae2e47a3637"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/assets/icon.svg",
+      "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/scripts/caribbean_alignment.py",
+      "sha256": "008864e770de3b67e850e8ac4c96e2b63c946d1ce254d6a113a92f7317e019f8"
+    },
+    {
+      "path": "skills/caribbean-ai-alignment/agents/openai.yaml",
+      "sha256": "4be8264c7b2a95e5e58c1f49939079224e0e576947efc3da30b12ab74c15b039"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/SKILL.md",
+      "sha256": "646c5bb79a508ff07daa1de27299896c6183dc5c8b78f173c46214c500754b7f"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/references/sources.bib",
+      "sha256": "256a70878c888c8becde841d0c6e07c8b3308ec2a1f5faecf144dabb2ca52fc6"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/references/claim-evidence.csv",
+      "sha256": "1c0b4f89a26f557ac3a4bee102566866001e3cbb3eddf35ad7ef0fa46da5dec9"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/references/sources.md",
+      "sha256": "ca98c1e9433222d49152fd2b78bf305088acbdcae9529acd0b57aac05579d144"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/references/methodology.md",
+      "sha256": "e10487a7dd7cc996895d4b46508469ea99deecdc1a1e4d51133c105200373c7f"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/references/context-checklist.md",
+      "sha256": "29ffde599977c97be725e0a667cca9663797bfb74867704ad76b0ae2e47a3637"
+    },
+    {
+      "path": "platforms/claude/caribbean-ai-alignment/scripts/caribbean_alignment.py",
+      "sha256": "008864e770de3b67e850e8ac4c96e2b63c946d1ce254d6a113a92f7317e019f8"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/SKILL.md",
+      "sha256": "49428dee0a745bad16c763fdd07dcfb3fab03270262dad5f84da3b1076631c86"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/references/sources.bib",
+      "sha256": "256a70878c888c8becde841d0c6e07c8b3308ec2a1f5faecf144dabb2ca52fc6"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/references/claim-evidence.csv",
+      "sha256": "1c0b4f89a26f557ac3a4bee102566866001e3cbb3eddf35ad7ef0fa46da5dec9"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/references/sources.md",
+      "sha256": "ca98c1e9433222d49152fd2b78bf305088acbdcae9529acd0b57aac05579d144"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/references/methodology.md",
+      "sha256": "e10487a7dd7cc996895d4b46508469ea99deecdc1a1e4d51133c105200373c7f"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/references/context-checklist.md",
+      "sha256": "29ffde599977c97be725e0a667cca9663797bfb74867704ad76b0ae2e47a3637"
+    },
+    {
+      "path": "platforms/gemini/caribbean-ai-alignment/scripts/caribbean_alignment.py",
+      "sha256": "008864e770de3b67e850e8ac4c96e2b63c946d1ce254d6a113a92f7317e019f8"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/SKILL.md",
+      "sha256": "d443d87e8c5abd9744e239008a504623931cb248095e60d648027e8a990690cd"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/agents/openai.yaml",
+      "sha256": "02882bb25bbbff293d69fd7e34eca9f0170eae90c786a751d372cf6e50728165"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/references/sources.bib",
+      "sha256": "256a70878c888c8becde841d0c6e07c8b3308ec2a1f5faecf144dabb2ca52fc6"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/references/claim-evidence.csv",
+      "sha256": "1c0b4f89a26f557ac3a4bee102566866001e3cbb3eddf35ad7ef0fa46da5dec9"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/references/sources.md",
+      "sha256": "ca98c1e9433222d49152fd2b78bf305088acbdcae9529acd0b57aac05579d144"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/references/methodology.md",
+      "sha256": "e10487a7dd7cc996895d4b46508469ea99deecdc1a1e4d51133c105200373c7f"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/references/context-checklist.md",
+      "sha256": "29ffde599977c97be725e0a667cca9663797bfb74867704ad76b0ae2e47a3637"
+    },
+    {
+      "path": "platforms/chatgpt/caribbean-ai-alignment/scripts/caribbean_alignment.py",
+      "sha256": "008864e770de3b67e850e8ac4c96e2b63c946d1ce254d6a113a92f7317e019f8"
+    },
+    {
+      "path": "papers/caribbean-ai-alignment-methods.md",
+      "sha256": "829db612a6346dc7635daac348d09fda97ae846834a820daf29b6c8c6158448f"
+    }
+  ]
+}

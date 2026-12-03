@@ -1,0 +1,122 @@
+{
+  "rubric_version": "caribbean-ai-alignment-0.1",
+  "project": "Constructed visitor-information service; no real deployment",
+  "review_date": "2026-12-03",
+  "reviewer": "Example reviewer; not a real audit",
+  "context": {
+    "jurisdictions": [
+      "Jamaica — constructed context"
+    ],
+    "communities": [
+      "Example intended service users"
+    ],
+    "languages": [
+      "English; additional local language needs not established"
+    ],
+    "use_case": "Constructed visitor-information assistant for method demonstration",
+    "decision_owner": "Example service owner",
+    "scope_limitations": "All evidence is constructed. This is a calculation example, not an assessment of Jamaica or an organisation."
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "description": "Constructed exercise record used to demonstrate schema; not evidence of actual controls.",
+      "locator": "examples/caribbean-ai-alignment/README.md",
+      "date": "2026-12-03",
+      "kind": "document"
+    }
+  ],
+  "ratings": {
+    "participation": {
+      "rating": 3,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "language_culture": {
+      "rating": 2,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "data": {
+      "rating": 2,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "performance": {
+      "rating": 2,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "access_resilience": {
+      "rating": 2,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "accountability": {
+      "rating": 3,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "privacy_security": {
+      "rating": 2,
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed example rating."
+    },
+    "stewardship": {
+      "rating": null,
+      "evidence_ids": [],
+      "rationale": "Missing evidence in this constructed case."
+    }
+  },
+  "gates": {
+    "rights_safety": {
+      "status": "clear",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed clear check; no real clearance is claimed."
+    },
+    "discriminatory_exclusion": {
+      "status": "clear",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed clear check; no real clearance is claimed."
+    },
+    "sensitive_data": {
+      "status": "clear",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed clear check; no real clearance is claimed."
+    },
+    "human_remedy": {
+      "status": "clear",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed clear check; no real clearance is claimed."
+    },
+    "cultural_permission": {
+      "status": "clear",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Constructed clear check; no real clearance is claimed."
+    }
+  }
+}

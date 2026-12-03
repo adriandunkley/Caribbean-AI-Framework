@@ -1,0 +1,23 @@
+{
+  "checked_date": "2026-12-03",
+  "status": "PASS",
+  "method": "Executed tools/package_skill.py separately for claude, gemini and chatgpt; opened each ZIP, checked CRC, and required a skill-root SKILL.md.",
+  "archives": [
+    {
+      "name": "caribbean-ai-alignment-chatgpt.zip",
+      "files": 8,
+      "crc_error": null
+    },
+    {
+      "name": "caribbean-ai-alignment-claude.zip",
+      "files": 7,
+      "crc_error": null
+    },
+    {
+      "name": "caribbean-ai-alignment-gemini.zip",
+      "files": 7,
+      "crc_error": null
+    }
+  ],
+  "host_installation_or_execution_tested": false
+}

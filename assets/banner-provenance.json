@@ -1,0 +1,22 @@
+{
+  "created_date": "2026-12-03",
+  "method": "Built-in image generation",
+  "author_credit": "Adrian Dunkley",
+  "display_export": {
+    "path": "assets/caribbean-ai-framework-banner.jpg",
+    "format": "JPEG",
+    "quality": 93,
+    "chroma_sampling": "4:4:4",
+    "canvas_preserved": true,
+    "description": "Full-resolution display encoding of the generated PNG; no cropping, composition or typography changes.",
+    "sha256": "4c61f7e469fc8918ecbc2a456771cd4e170dee15de2a6c5c6272826a840960e1",
+    "bytes": 509931
+  },
+  "dimensions": [
+    2172,
+    724
+  ],
+  "sha256": "63956f1fe2f1322e2b4dd33adfec38d9df1649441ff8b8e90ec5032a9f0bf9e3",
+  "size_bytes": 2293787,
+  "newly_generated_date": "2026-12-03"
+}

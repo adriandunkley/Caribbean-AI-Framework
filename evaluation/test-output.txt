@@ -1,0 +1,40 @@
+test_assessment_roundtrip_matches_unchanged_scorer (test_mcp_transport.MCPTransportTests.test_assessment_roundtrip_matches_unchanged_scorer) ... ok
+test_bundled_scorers_match_canonical_source (test_mcp_transport.MCPTransportTests.test_bundled_scorers_match_canonical_source) ... ok
+test_critical_concern_survives_a_high_score (test_mcp_transport.MCPTransportTests.test_critical_concern_survives_a_high_score) ... ok
+test_escaped_unicode_id_preserves_response_and_session (test_mcp_transport.MCPTransportTests.test_escaped_unicode_id_preserves_response_and_session) ... ok
+test_integer_conversion_limit_does_not_terminate_session (test_mcp_transport.MCPTransportTests.test_integer_conversion_limit_does_not_terminate_session) ... ok
+test_invalid_request_shapes_and_input_limits (test_mcp_transport.MCPTransportTests.test_invalid_request_shapes_and_input_limits) ... ok
+test_lifecycle_discovery_and_tool_metadata (test_mcp_transport.MCPTransportTests.test_lifecycle_discovery_and_tool_metadata) ... ok
+test_malformed_input_recovers_without_restarting (test_mcp_transport.MCPTransportTests.test_malformed_input_recovers_without_restarting) ... ok
+test_notifications_are_silent_and_rubric_remains_available (test_mcp_transport.MCPTransportTests.test_notifications_are_silent_and_rubric_remains_available) ... ok
+test_oversize_line_is_drained_and_next_request_works (test_mcp_transport.MCPTransportTests.test_oversize_line_is_drained_and_next_request_works) ... ok
+test_protocol_negotiation_and_state_requirements (test_mcp_transport.MCPTransportTests.test_protocol_negotiation_and_state_requirements) ... ok
+test_standalone_package_launches_from_manifest_without_writes (test_mcp_transport.MCPTransportTests.test_standalone_package_launches_from_manifest_without_writes) ... ok
+test_tool_errors_are_distinct_from_protocol_errors (test_mcp_transport.MCPTransportTests.test_tool_errors_are_distinct_from_protocol_errors) ... ok
+test_80_seeded_monotonic_transitions (test_recovery.AlignmentVerification.test_80_seeded_monotonic_transitions) ... ok
+test_actual_cli_and_rubric (test_recovery.AlignmentVerification.test_actual_cli_and_rubric) ... ok
+test_actual_cli_rejects_bad_input_without_score (test_recovery.AlignmentVerification.test_actual_cli_rejects_bad_input_without_score) ... ok
+test_all_unknown (test_recovery.AlignmentVerification.test_all_unknown) ... ok
+test_article_missing_case (test_recovery.AlignmentVerification.test_article_missing_case) ... ok
+test_critical_overrides_100 (test_recovery.AlignmentVerification.test_critical_overrides_100) ... ok
+test_critical_overrides_missingness (test_recovery.AlignmentVerification.test_critical_overrides_missingness) ... ok
+test_dates_and_future_evidence (test_recovery.AlignmentVerification.test_dates_and_future_evidence) ... ok
+test_empty_context_not_assumed (test_recovery.AlignmentVerification.test_empty_context_not_assumed) ... ok
+test_endpoints_and_complete_status (test_recovery.AlignmentVerification.test_endpoints_and_complete_status) ... ok
+test_evidence_references_and_unique_ids (test_recovery.AlignmentVerification.test_evidence_references_and_unique_ids) ... ok
+test_evidence_required_for_known_finding (test_recovery.AlignmentVerification.test_evidence_required_for_known_finding) ... ok
+test_hash_is_order_independent_and_evidence_sensitive (test_recovery.AlignmentVerification.test_hash_is_order_independent_and_evidence_sensitive) ... ok
+test_high_average_does_not_hide_gap (test_recovery.AlignmentVerification.test_high_average_does_not_hide_gap) ... ok
+test_invalid_gate_state_and_missing_gate (test_recovery.AlignmentVerification.test_invalid_gate_state_and_missing_gate) ... ok
+test_invalid_rating_types (test_recovery.AlignmentVerification.test_invalid_rating_types) ... ok
+test_json_duplicate_and_nonfinite_rejected (test_recovery.AlignmentVerification.test_json_duplicate_and_nonfinite_rejected) ... ok
+test_missing_and_extra_domains (test_recovery.AlignmentVerification.test_missing_and_extra_domains) ... ok
+test_result_is_snapshot_of_input (test_recovery.AlignmentVerification.test_result_is_snapshot_of_input) ... ok
+test_two_unknowns_all_25_completions (test_recovery.AlignmentVerification.test_two_unknowns_all_25_completions) ... ok
+test_unknown_gate_prevents_release_status (test_recovery.AlignmentVerification.test_unknown_gate_prevents_release_status) ... ok
+test_unknown_root_fields_rejected (test_recovery.AlignmentVerification.test_unknown_root_fields_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.826s
+
+OK

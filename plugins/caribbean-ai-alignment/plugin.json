@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "caribbean-ai-alignment",
+  "version": "0.1.1",
+  "description": "Review documented AI controls for a named Caribbean context, with evidence coverage and critical checks.",
+  "author": {"name": "Adrian Dunkley", "url": "https://adriandunkley.net"},
+  "homepage": "https://adriandunkley.net/skills/#caribbean-ai-alignment",
+  "repository": "https://github.com/adriandunkley/Caribbean-AI-Framework",
+  "license": "MIT",
+  "keywords": ["caribbean", "ai", "alignment", "evidence", "mcp"]
+}
